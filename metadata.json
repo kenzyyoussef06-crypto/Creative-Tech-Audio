@@ -1,0 +1,5 @@
+{
+  "name": "Kenzy's Voice Agent",
+  "description": "A multilingual professional voice agent for Kenzy Youssef, a fashion business student.",
+  "requestFramePermissions": ["microphone"]
+}
